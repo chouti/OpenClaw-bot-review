@@ -125,6 +125,18 @@ const translations: Record<Locale, Record<string, string>> = {
     "agent.modelApplyHint": "儲存後會自動重新啟動 Gateway，以套用新模型。",
     "agent.modelApplyFailed": "模型套用失敗",
     "agent.currentUnknownModel": "目前模型（不在候選列表）",
+    "agent.browseWorkspace": "工作區",
+    "agent.browseWorkspaceTooltip": "瀏覽工作區文件",
+
+    // workspace
+    "workspace.titleSuffix": "工作區",
+    "workspace.empty": "此目錄為空",
+    "workspace.back": "返回",
+    "workspace.breadcrumb.root": "根目錄",
+    "workspace.file.name": "名稱",
+    "workspace.file.size": "大小",
+    "workspace.file.modified": "修改時間",
+    "workspace.pathLabel": "路徑",
 
     // agent status
     "agent.status.working": "工作中",
@@ -413,6 +425,18 @@ const translations: Record<Locale, Record<string, string>> = {
     "agent.modelApplyHint": "保存后会自动重启 Gateway，以应用新模型。",
     "agent.modelApplyFailed": "模型应用失败",
     "agent.currentUnknownModel": "当前模型（不在候选列表）",
+    "agent.browseWorkspace": "工作区",
+    "agent.browseWorkspaceTooltip": "浏览工作区文件",
+
+    // workspace
+    "workspace.titleSuffix": "工作区",
+    "workspace.empty": "此目录为空",
+    "workspace.back": "返回",
+    "workspace.breadcrumb.root": "根目录",
+    "workspace.file.name": "名称",
+    "workspace.file.size": "大小",
+    "workspace.file.modified": "修改时间",
+    "workspace.pathLabel": "路径",
 
     // agent status
     "agent.status.working": "工作中",
@@ -701,6 +725,18 @@ const translations: Record<Locale, Record<string, string>> = {
     "agent.modelApplyHint": "Saving will restart the Gateway automatically to apply the new model.",
     "agent.modelApplyFailed": "Failed to apply model",
     "agent.currentUnknownModel": "Current model (not in option list)",
+    "agent.browseWorkspace": "Workspace",
+    "agent.browseWorkspaceTooltip": "Browse workspace files",
+
+    // workspace
+    "workspace.titleSuffix": "Workspace",
+    "workspace.empty": "This directory is empty",
+    "workspace.back": "Back",
+    "workspace.breadcrumb.root": "Root",
+    "workspace.file.name": "Name",
+    "workspace.file.size": "Size",
+    "workspace.file.modified": "Modified",
+    "workspace.pathLabel": "Path",
 
     // agent status
     "agent.status.working": "Working",

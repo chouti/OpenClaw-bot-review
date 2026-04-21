@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { buildGatewayUrl } from "@/lib/gateway-url";
 import { getPlatformDisplayName } from "@/lib/platforms";
 
@@ -585,6 +586,14 @@ export function AgentCard({
                 >
                   📊 {t("agent.stats")}
                 </a>
+                <Link
+                  href={`/workspace/${agent.id}`}
+                  onClick={(e) => e.stopPropagation()}
+                  className="text-[var(--accent)] hover:underline cursor-pointer text-[10px]"
+                  title={t("agent.browseWorkspaceTooltip")}
+                >
+                  📁 {t("agent.browseWorkspace")}
+                </Link>
               </div>
             </div>
             <div className="flex items-center justify-between text-xs mt-1">
