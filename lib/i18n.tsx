@@ -138,6 +138,19 @@ const translations: Record<Locale, Record<string, string>> = {
     "workspace.file.modified": "修改時間",
     "workspace.pathLabel": "路徑",
 
+    // preview
+    "preview.title": "文件預覽",
+    "preview.edit": "編輯",
+    "preview.save": "保存",
+    "preview.saving": "保存中...",
+    "preview.cancel": "取消",
+    "preview.close": "關閉",
+    "preview.unsupported": "無法預覽此文件類型",
+    "preview.loading": "載入中...",
+    "preview.error": "載入文件失敗",
+    "preview.saveSuccess": "保存成功",
+    "preview.saveError": "保存失敗",
+
     // agent status
     "agent.status.working": "工作中",
     "agent.status.online": "線上",
@@ -438,6 +451,19 @@ const translations: Record<Locale, Record<string, string>> = {
     "workspace.file.modified": "修改时间",
     "workspace.pathLabel": "路径",
 
+    // preview
+    "preview.title": "文件预览",
+    "preview.edit": "编辑",
+    "preview.save": "保存",
+    "preview.saving": "保存中...",
+    "preview.cancel": "取消",
+    "preview.close": "关闭",
+    "preview.unsupported": "无法预览此文件类型",
+    "preview.loading": "加载中...",
+    "preview.error": "加载文件失败",
+    "preview.saveSuccess": "保存成功",
+    "preview.saveError": "保存失败",
+
     // agent status
     "agent.status.working": "工作中",
     "agent.status.online": "在线",
@@ -737,6 +763,19 @@ const translations: Record<Locale, Record<string, string>> = {
     "workspace.file.size": "Size",
     "workspace.file.modified": "Modified",
     "workspace.pathLabel": "Path",
+
+    // preview
+    "preview.title": "File Preview",
+    "preview.edit": "Edit",
+    "preview.save": "Save",
+    "preview.saving": "Saving...",
+    "preview.cancel": "Cancel",
+    "preview.close": "Close",
+    "preview.unsupported": "Cannot preview this file type",
+    "preview.loading": "Loading...",
+    "preview.error": "Failed to load file",
+    "preview.saveSuccess": "Saved successfully",
+    "preview.saveError": "Failed to save",
 
     // agent status
     "agent.status.working": "Working",

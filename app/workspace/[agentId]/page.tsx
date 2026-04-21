@@ -4,6 +4,7 @@ import { useEffect, useState, Suspense } from "react";
 import { useSearchParams, useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { WorkspaceFileList, FileItem } from "@/app/components/workspace-file-list";
+import { FilePreviewModal } from "@/app/components/file-preview-modal";
 import { useI18n } from "@/lib/i18n";
 
 interface AgentInfo {
@@ -74,6 +75,7 @@ function WorkspacePageContent() {
   const [agent, setAgent] = useState<AgentInfo | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const [previewFile, setPreviewFile] = useState<FileItem | null>(null);
 
   // 获取 Agent 信息
   useEffect(() => {
@@ -192,8 +194,18 @@ function WorkspacePageContent() {
             files={data?.files || []}
             currentPath={currentPath}
             onNavigate={handleNavigate}
+            onFileClick={(file) => setPreviewFile(file)}
           />
         </div>
+
+        {previewFile && (
+          <FilePreviewModal
+            file={previewFile}
+            agentId={agentId}
+            currentPath={currentPath}
+            onClose={() => setPreviewFile(null)}
+          />
+        )}
 
         {/* 底部信息 */}
         {data?.workspacePath && (

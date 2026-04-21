@@ -125,7 +125,9 @@ export function WorkspaceFileList({
             className={`grid grid-cols-12 gap-4 px-4 py-3 text-sm items-center transition-colors ${
               file.type === "directory"
                 ? "hover:bg-[var(--accent)]/10 cursor-pointer"
-                : "hover:bg-[var(--card-hover)]"
+                : onFileClick
+                  ? "hover:bg-[var(--card-hover)] cursor-pointer"
+                  : "hover:bg-[var(--card-hover)]"
             }`}
             onClick={() => {
               if (file.type === "directory") {
@@ -152,6 +154,9 @@ export function WorkspaceFileList({
               </span>
               {file.type === "directory" && (
                 <span className="text-[var(--text-muted)] text-xs shrink-0">→</span>
+              )}
+              {file.type === "file" && onFileClick && (
+                <span className="text-[var(--text-muted)] text-xs shrink-0">👁</span>
               )}
             </div>
             <div className="col-span-3 text-[var(--text-muted)]">
