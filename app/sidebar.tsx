@@ -652,8 +652,8 @@ export function Sidebar() {
                     🦞
                   </span>
                   <div>
-                    <div className="text-sm font-bold text-[var(--text)] tracking-wide">OPENCLAW</div>
-                    <div className="text-[10px] text-[var(--text-muted)] tracking-wider">BOT DASHBOARD</div>
+                    <div className="text-sm font-bold text-[var(--text)] tracking-wide">峰照 MAS</div>
+                    <div className="text-[10px] text-[var(--text-muted)] tracking-wider">CONTROL CENTER</div>
                   </div>
                 </Link>
                 <button

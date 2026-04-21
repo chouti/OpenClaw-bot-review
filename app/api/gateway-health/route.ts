@@ -1,5 +1,4 @@
 import { NextResponse } from "next/server";
-import path from "path";
 import { exec, execFile } from "child_process";
 import { promisify } from "util";
 import { readJsonFileSync } from "@/lib/json";
@@ -10,6 +9,15 @@ const DEGRADED_LATENCY_MS = 1500;
 const execFileAsync = promisify(execFile);
 const execAsync = promisify(exec);
 let cachedOpenclawVersion: { value: string | null; expiresAt: number } | null = null;
+
+function normalizeGatewayToken(raw: any): string {
+  if (typeof raw === "string") return raw;
+  if (raw && typeof raw === "object") {
+    if (typeof raw.value === "string") return raw.value;
+    if (typeof raw.id === "string") return "";
+  }
+  return "";
+}
 
 function quoteShellArg(arg: string): string {
   if (/^[A-Za-z0-9_./:=@-]+$/.test(arg)) return arg;
@@ -127,7 +135,7 @@ export async function GET() {
     const openclawVersion = await getOpenclawVersion();
     const config = readJsonFileSync<any>(CONFIG_PATH);
     const port = config.gateway?.port || 18789;
-    const token = config.gateway?.auth?.token || "";
+    const token = normalizeGatewayToken(config.gateway?.auth?.token);
     const webUrl = `http://localhost:${port}/chat${token ? '?token=' + encodeURIComponent(token) : ''}`;
 
     const url = `http://localhost:${port}/api/health`;
@@ -204,7 +212,7 @@ export async function GET() {
     const token = (() => {
       try {
         const cfg = readJsonFileSync<any>(CONFIG_PATH);
-        return cfg.gateway?.auth?.token || "";
+        return normalizeGatewayToken(cfg.gateway?.auth?.token);
       } catch {
         return "";
       }

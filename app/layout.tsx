@@ -6,8 +6,8 @@ import { AlertMonitor } from "./alert-monitor";
 import { GlobalBugsOverlay } from "./global-bugs-overlay";
 
 export const metadata: Metadata = {
-  title: "OpenClaw Bot Dashboard",
-  description: "查看所有 OpenClaw 机器人配置",
+  title: "峰照 MAS 控制台",
+  description: "峰照网络内部多智能体控制台",
 };
 
 export const viewport: Viewport = {
